@@ -4,4 +4,4 @@
 
 # Ember Circuit
 
-A hand-painted dusk-time arcade racer: choose the light Wren or fast Bison, then take on five rivals for three laps around a hairpin-and-sweeper circuit. Brake early, throw the car into a drift, and chase the chequered flag.
+A hard inked, cel-shaded dusk racer: choose Ember Circuit's autumn switchbacks or the Lakefront Run, then take on five rivals for five laps. Pick the nimble Wren or fast Bison, brake into the bends, throw the car into a drift, and chase the chequered flag over a roughly two-minute race.

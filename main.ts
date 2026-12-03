@@ -1,12 +1,12 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Ember Circuit is a five-lap arcade racer with two routes: autumn switchbacks and a lakeside
+// causeway. Six cars contest each race, with two selectable player cars, drifting, braking, lap
+// timing, speed and position readouts, a start countdown and a restartable results screen.
+// The canvas art uses inked silhouettes, clipped cel-shading, bright curb blocks and hard shadows.
+// The static game under game/ runs offline in a desktop browser; it needs no external assets.
+// This entry copies that game and its four reviewed browser screenshots to the make.fun output,
+// then writes the dossier with the vendored make.fun helper. Keep shots.json aligned with the
+// files in screenshots/: it is the explicit allowlist handed to the grader, in cover order.
+// For a local hand-in preview, set MAKEFUN_OUTPUT_DIR to a writable folder before running main.ts.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:

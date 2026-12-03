@@ -7,12 +7,13 @@ export function updateAI(cars, dt, elapsed, playerProgress = 0) {
     let angle = Math.atan2(target.y - car.y, target.x - car.x), delta = Math.atan2(Math.sin(angle - car.angle), Math.cos(angle - car.angle));
     const bend = Math.abs(Math.atan2(Math.sin(ahead.angle - near.angle), Math.cos(ahead.angle - near.angle)));
     const mistake = Math.sin(elapsed * (0.53 + i * 0.06) + i * 3) * (1 - car.skill) * 1.3;
-    const gapPace = Math.max(-0.06, Math.min(0.06, (playerProgress - (car.lap + car.progress)) * 0.12));
-    const pace = Math.max(0.94, Math.min(1.06, car.pace + Math.sin(elapsed * 0.21 + i) * 0.012 + gapPace));
+    const gap = playerProgress - (car.lap + car.progress);
+    const gapPace = Math.max(-0.18, Math.min(0.18, gap * 0.72));
+    const pace = Math.max(0.78, Math.min(1.22, car.pace + Math.sin(elapsed * 0.21 + i) * 0.006 + gapPace));
     const desired = (220 + (1 - bend) * 100) * pace * (bend > 0.75 ? 0.79 : 1);
     car.speed += (desired - car.speed) * Math.min(1, dt * 1.6);
     car.previous = car.progress;
-    const rawProgress = car.progress + car.speed * dt / 3500 * (1 + mistake * 0.03);
+    const rawProgress = car.progress + car.speed * dt / 5300 * (1 + mistake * 0.03);
     if (rawProgress >= 1) car.lap += 1;
     car.progress = rawProgress % 1;
     car.raceTime += dt;

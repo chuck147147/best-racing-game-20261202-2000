@@ -1,6 +1,6 @@
 [
-  { "name": "1-start.jpg", "query": "?shot=play&seed=1" },
-  { "name": "2-play.jpg", "query": "?shot=title&seed=1" },
-  { "name": "3-countdown.jpg", "query": "?shot=start&seed=1" },
-  { "name": "3-end.jpg", "query": "?shot=end&seed=1" }
+  { "name": "1-start.jpg", "query": "?shot=play&track=ember&car=wren" },
+  { "name": "2-play.jpg", "query": "?shot=play&track=lake&car=bison" },
+  { "name": "3-countdown.jpg", "query": "?shot=start&track=ember" },
+  { "name": "4-end.jpg", "query": "?shot=end&track=lake" }
 ]
